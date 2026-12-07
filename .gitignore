@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local environment and tool folders
+.env
+.env.*
+.claude/
+/~/
+
+# Personal working files: screenshots, chat media, visual references
+/*.png
+/*.jpg
+/*.jpeg
+/*.mp4
+/chatgpt-design/
+
+# Duplicate of public/sobo-v01.riv, which the app serves
+/sobo-v01.riv
